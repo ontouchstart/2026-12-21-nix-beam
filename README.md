@@ -3,7 +3,7 @@
 ```
 % make
 nix develop --command bash -c 'erl -version'
-Erlang (SMP,ASYNC_THREADS) (BEAM) emulator version 16.4.0.9
+Erlang (SMP,ASYNC_THREADS) (BEAM) emulator version 17.1.3
 cat -n Makefile
      1	a:v;cat -n Makefile
      2	d:;nix develop 

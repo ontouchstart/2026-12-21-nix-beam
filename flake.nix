@@ -13,7 +13,10 @@
       };
 
       in pkgs.mkShell {
-        buildInputs = [ pkgs.beam28Packages.erlang ];
+        buildInputs = [
+          pkgs.beam29Packages.erlang
+          pkgs.beam29Packages.rebar3
+        ];
 
         shellHook = ''
           export LANG=C.UTF-8
